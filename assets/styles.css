@@ -322,17 +322,14 @@ footer a,
 }
 
 .logo {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 10px;
   min-height: 46px;
-  font: 700 22px/1 var(--narrow);
-  letter-spacing: -.04em;
 }
 
 .logo svg {
-  width: 30px;
-  height: 21px;
+  width: 124px;
+  height: 20px;
 }
 
 .nav ul {
@@ -1271,13 +1268,10 @@ footer {
   padding: clamp(56px, 6vw, 96px) var(--pad) 36px;
 }
 
-footer .logo {
-  font-size: 34px;
-}
-
 footer .logo svg {
-  width: 44px;
-  height: 31px;
+  width: clamp(168px, 14.5vw, 210px);
+  height: auto;
+  aspect-ratio: 472.5 / 76.5;
 }
 
 .tagline {
@@ -1427,6 +1421,10 @@ footer li a:hover,
     flex-wrap: wrap;
     justify-content: space-between;
     padding-left: 18px;
+  }
+  .nav .logo svg {
+    width: 111px;
+    height: 18px;
   }
   .menu {
     display: flex;
