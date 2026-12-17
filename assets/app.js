@@ -400,8 +400,32 @@
     }));
   }, true);
 
+  let cycleTimer = null;
+
   // --- Page-Specific Interactive Initializer ---
   function initPageInteractions() {
+    clearInterval(cycleTimer);
+    cycleTimer = null;
+
+    // 0. Inline cycling badge in "Tell [badge] us more" (Contact / Review page)
+    const cycleBox = document.querySelector('[data-inline-cycle]');
+    if (cycleBox && !reducedMotion()) {
+      const cycleImg = cycleBox.querySelector('img');
+      const frames = [
+        { src: 'assets/art/candle.svg', bg: 'var(--orange)' },
+        { src: 'assets/art/reel.svg', bg: 'var(--pink)' },
+        { src: 'assets/art/bottle.svg', bg: 'var(--green)' },
+        { src: 'assets/art/page.svg', bg: 'var(--sky)' },
+        { src: 'assets/art/parcel.svg', bg: 'var(--sand)' },
+      ];
+      let idx = 0;
+      cycleTimer = setInterval(() => {
+        idx = (idx + 1) % frames.length;
+        if (cycleImg) cycleImg.src = frames[idx].src;
+        cycleBox.style.setProperty('--c', frames[idx].bg);
+      }, 2200);
+    }
+
     // 1. Store Review Form
     const form = document.getElementById('review-form');
     if (form) {
@@ -413,15 +437,6 @@
       const endpoint = form.dataset.endpoint;
       if (endpoint) document.getElementById('note')?.remove();
 
-      const focusBtn = document.querySelector('.invite .btn[href="#review-form"]');
-      if (focusBtn) {
-        focusBtn.addEventListener('click', (e) => {
-          e.preventDefault();
-          form.scrollIntoView();
-          form.elements.name?.focus({ preventScroll: true });
-        });
-      }
-
       form.addEventListener('submit', async (e) => {
         if (!form.checkValidity()) {
           e.preventDefault();
@@ -432,11 +447,13 @@
         e.preventDefault();
         const data = new FormData(form);
         if (!endpoint) {
+          const phone = data.get('phone') ? `\nPhone: ${data.get('phone')}` : '';
+          const project = data.get('project') ? `\nProject: ${data.get('project')}` : '';
           const text =
             `Hi Monoforum, I'd like a free store review.\n\n` +
             `Name: ${data.get('name')}\n` +
             `Email: ${data.get('email')}\n` +
-            `Store: ${data.get('store')}\n\n` +
+            `Store: ${data.get('store')}${phone}${project}\n\n` +
             `${data.get('text')}`;
           window.open('https://wa.me/97477986334?text=' + encodeURIComponent(text), '_blank', 'noopener');
           status.textContent = 'Your message is ready in WhatsApp. Press send there to reach us.';

@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Free Store Review | Monoforum Digitals</title>
-<meta name="description" content="Send us your Shopify store link and tell us where orders are stalling. Get a free store review from Monoforum Digitals.">
+<title>Free Store Review &amp; Contact | Monoforum Digitals</title>
+<meta name="description" content="Let’s talk. Send us your Shopify store link and tell us where orders are stalling for a free store review from Monoforum Digitals.">
 <link rel="canonical" href="https://monoforumdigitals.com/review.html">
-<meta name="theme-color" content="#f0f0e4">
+<meta name="theme-color" content="#f7f7f0">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://monoforumdigitals.com/review.html">
-<meta property="og:title" content="Where are you losing sales? | Monoforum Digitals">
+<meta property="og:title" content="Let’s talk | Monoforum Digitals">
 <meta property="og:description" content="Send us your store link and we’ll look at your store through a shopper’s eyes and show you what we’d change first.">
 <meta property="og:image" content="https://monoforumdigitals.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -40,63 +40,104 @@
   </ul>
 </nav>
 
-<main id="main-content" tabindex="-1">
-  <header class="page-hero">
-    <svg class="page-hero__bg" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M720 780V340a305 305 0 0 1 610 0v440" fill="none" stroke="#f8f8f1" stroke-width="170"/></svg>
-    <div class="wrap">
-      <span class="eyebrow">Free Store Review</span>
-      <h1>Where are you <em>losing sales?</em></h1>
-      <p>Send us your store link and tell us what’s been frustrating you. We’ll look at your store through a shopper’s eyes and show you what we’d change first.</p>
+<main id="main-content" class="contact-main" tabindex="-1">
+  <header class="contact-hero">
+    <div class="contact-hero__grid">
+      <div class="contact-hero__title">
+        <h1>Let’s <em>talk</em></h1>
+      </div>
+      <div class="contact-hero__info">
+        <dl class="contact-kv">
+          <dt>Call us:</dt>
+          <dd><a href="tel:+97477986334">+974 7798 6334</a></dd>
+          <dt>WhatsApp:</dt>
+          <dd><a href="https://wa.me/97477986334" target="_blank" rel="noopener">Chat with our team</a></dd>
+          <dt>Address:</dt>
+          <dd>Building 38, Floor 5, Street 963, Zone 26, Qatar</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="contact-visual">
+      <div class="contact-visual__copy">
+        <span class="eyebrow">Free Store Review</span>
+        <h2>Where are you <em>losing sales?</em></h2>
+        <p>Send us your store link and tell us what’s been frustrating you. We’ll look at your store through a shopper’s eyes and show you what we’d change first.</p>
+      </div>
+      <div class="contact-visual__art" aria-hidden="true">
+        <img src="assets/art/team.svg" width="600" height="750" alt="">
+        <img src="assets/art/reel.svg" width="600" height="750" alt="">
+        <img src="assets/art/size.svg" width="600" height="750" alt="">
+      </div>
     </div>
   </header>
 
-  <section class="sheet">
-    <div class="review">
-      <div class="panel invite">
-        <h2>What we’ll <em>check for you.</em></h2>
-        <p>No automated checklist—we personally walk your storefront the way a real customer on a phone does.</p>
-        <ol class="invite-steps">
-          <li><b>01</b><span>First impression from ad creative to product page</span></li>
-          <li><b>02</b><span>Clarity on sizing, delivery dates, and pricing</span></li>
-          <li><b>03</b><span>Checkout friction causing shoppers to leave before paying</span></li>
-        </ol>
-        <a class="btn" href="#review-form">Fill Out the Form <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  <section class="contact-form-section">
+    <div class="contact-form-wrap">
+      <div class="contact-form-col">
+        <h2 class="tell-heading">
+          Tell
+          <span class="inline-cycle" data-inline-cycle style="--c:var(--orange)" aria-hidden="true">
+            <img src="assets/art/candle.svg" width="72" height="72" alt="">
+          </span>
+          us <em>more</em>
+        </h2>
+
+        <!-- data-endpoint: leave empty to send through WhatsApp, or paste a form service URL to receive requests by email. -->
+        <form class="mandelo-form" id="review-form" action="https://wa.me/97477986334" method="get" data-endpoint="">
+          <div class="field">
+            <label for="review-name">Your name</label>
+            <input id="review-name" name="name" autocomplete="name" enterkeyhint="next" placeholder="Name" data-error="err-name" required>
+            <div id="err-name" class="error-msg">Error: Please enter your name.</div>
+          </div>
+
+          <div class="field">
+            <label for="review-store">Store link</label>
+            <input id="review-store" name="store" inputmode="url" autocomplete="url" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" placeholder="yourstore.com" data-error="err-store" required>
+            <div id="err-store" class="error-msg">Error: Please enter your Shopify store URL.</div>
+          </div>
+
+          <div class="field">
+            <label for="review-email">Work email</label>
+            <input id="review-email" name="email" type="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" placeholder="you@yourstore.com" data-error="err-email" required>
+            <div id="err-email" class="error-msg">Error: Enter an email address in the format you@yourstore.com.</div>
+          </div>
+
+          <div class="field">
+            <label for="review-phone">Phone / WhatsApp</label>
+            <input id="review-phone" name="phone" type="tel" autocomplete="tel" enterkeyhint="next" placeholder="+974 ...">
+          </div>
+
+          <div class="field full">
+            <label for="review-project">Project type</label>
+            <select class="brand-select" id="review-project" name="project" data-error="err-project" required>
+              <button type="button"><selectedcontent></selectedcontent></button>
+              <option value="" disabled selected>Select project type</option>
+              <option value="Full Store Review">Full Store Review</option>
+              <option value="Short Videos & Reels">Short Videos &amp; Reels</option>
+              <option value="Paid Ads & Attribution">Paid Ads &amp; Attribution</option>
+              <option value="Shopify Store & Checkout">Shopify Store &amp; Checkout</option>
+              <option value="Other">Other</option>
+            </select>
+            <div id="err-project" class="error-msg">Error: Please choose a project type.</div>
+          </div>
+
+          <div class="field full">
+            <label for="review-text">Your challenge</label>
+            <textarea id="review-text" name="text" placeholder="Tell us what’s been frustrating you with your store or ads..." data-error="err-text" required></textarea>
+            <div id="err-text" class="error-msg">Error: Tell us briefly what challenge you’d like us to look at.</div>
+          </div>
+
+          <div class="mandelo-form__actions">
+            <small id="note" class="mandelo-form__note">Opens WhatsApp with your details ready to send.</small>
+            <button class="split-submit" type="submit">
+              <span class="split-submit__icon" aria-hidden="true"><svg><use href="#arrow"/></svg></span>
+              <span class="split-submit__label">Request Review</span>
+            </button>
+          </div>
+          <p class="full status" role="status"></p>
+        </form>
       </div>
-
-      <!-- data-endpoint: leave empty to send through WhatsApp, or paste a form service URL to receive requests by email. -->
-      <form class="panel review-form" id="review-form" action="https://wa.me/97477986334" method="get" data-endpoint="">
-        <div class="field">
-          <label for="review-name">Your name</label>
-          <span id="name-hint" class="hint">First and last name</span>
-          <input id="review-name" name="name" autocomplete="name" enterkeyhint="next" aria-describedby="name-hint" data-error="err-name" required>
-          <div id="err-name" class="error-msg">Error: Please enter your name.</div>
-        </div>
-
-        <div class="field">
-          <label for="review-email">Work email</label>
-          <span id="email-hint" class="hint">Format: you@yourstore.com</span>
-          <input id="review-email" name="email" type="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" aria-describedby="email-hint" data-error="err-email" required>
-          <div id="err-email" class="error-msg">Error: Enter an email address in the format you@yourstore.com.</div>
-        </div>
-
-        <div class="field full">
-          <label for="review-store">Store link</label>
-          <input id="review-store" name="store" inputmode="url" autocomplete="url" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" placeholder="yourstore.com" data-error="err-store" required>
-          <div id="err-store" class="error-msg">Error: Please enter your Shopify store URL.</div>
-        </div>
-
-        <div class="field full">
-          <label for="review-text">What’s the biggest challenge with your store right now?</label>
-          <textarea id="review-text" name="text" placeholder="For example, people add products to their carts but leave before paying." data-error="err-text" required></textarea>
-          <div id="err-text" class="error-msg">Error: Tell us briefly what challenge you’d like us to look at.</div>
-        </div>
-
-        <div class="full send">
-          <button class="btn" type="submit">Request My Free Review <svg aria-hidden="true"><use href="#arrow"/></svg></button>
-          <small id="note">Opens WhatsApp with your message ready to send.</small>
-        </div>
-        <p class="full status" role="status"></p>
-      </form>
     </div>
   </section>
 </main>
