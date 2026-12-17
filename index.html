@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monoforum Digitals | Shopify design, video and advertising</title>
+<meta name="description" content="We help Shopify brands get more orders from the money they already spend on ads. Get a free store review from Monoforum Digitals.">
+<link rel="canonical" href="https://monoforumdigitals.com/">
+<meta name="theme-color" content="#f0f0e4">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://monoforumdigitals.com/">
+<meta property="og:title" content="Good products deserve more sales.">
+<meta property="og:description" content="We help Shopify brands get more orders from the money they already spend on ads.">
+<meta property="og:image" content="https://monoforumdigitals.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/instrumentsans/v4/pximypc9vsFDm051Uf6KVwgkfoSxQ0GsQv8ToedPiefr-yp2JGEJOH9npSQi_jfykyw.woff2">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Monoforum Digitals","url":"https://monoforumdigitals.com/","image":"https://monoforumdigitals.com/assets/og.png","telephone":"+97477986334","address":{"@type":"PostalAddress","streetAddress":"Zone 26, Street 963, Building 38, Floor 5","addressCountry":"QA"}}
+</script>
+<style>
+/* Fonts (all open licence): narrow headings, body, serif accent */
+@font-face{font-family:Narrow;font-weight:700;font-display:swap;src:url(https://fonts.gstatic.com/s/instrumentsans/v4/pximypc9vsFDm051Uf6KVwgkfoSxQ0GsQv8ToedPiefr-yp2JGEJOH9npSQi_jfykyw.woff2) format("woff2")}
+@font-face{font-family:Stack;font-weight:300 600;font-display:swap;src:url(https://fonts.gstatic.com/s/stacksanstext/v1/kJErBuAJ-Q0hiGPmzHEu345X1JJnCry4.woff2) format("woff2")}
+@font-face{font-family:Serif;font-weight:300;font-display:swap;src:url(https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBt4ByzBDXXD9JVF438wJo_wC-ZF.woff2) format("woff2")}
+@font-face{font-family:NarrowFallback;font-weight:700;src:local("Arial Bold"),local("Arial-BoldMT");size-adjust:83%}
+
+:root{
+  --ink:#0a1105;--white:#fffff9;--ivory:#f7f7f0;--sand:#f0f0e4;--grey:#8a8a7a;--soft:#565c50;
+  --green:#66c974;--pink:#f99ff8;--orange:#f0752f;--sky:#8db8ff;--plate:#1c4fa1;
+  --pad:clamp(20px,4.5vw,64px);--space:clamp(96px,11vw,200px);--round:clamp(24px,2.6vw,40px);
+  --ease:cubic-bezier(.65,0,.05,1);--spring:cubic-bezier(.3,1.3,.5,1);
+  --narrow:Narrow,NarrowFallback,"Arial Narrow",sans-serif;--serif:Serif,Georgia,serif
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ivory);color:var(--ink);font:300 clamp(16px,1.15vw,19px)/1.6 Stack,system-ui,sans-serif;letter-spacing:-.02em;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+img{max-width:100%;height:auto}
+ul,ol{list-style:none;padding:0}
+:focus-visible{outline:3px solid var(--plate);outline-offset:3px;border-radius:4px}
+[id]{scroll-margin-top:96px}
+h1,h2,h3{font-family:var(--narrow);font-weight:700;letter-spacing:-.035em;word-spacing:.06em;line-height:.96;text-wrap:balance}
+h2{font-size:clamp(44px,5.4vw,96px)}
+h3{font-size:clamp(34px,3.6vw,62px);line-height:1}
+em{font-family:var(--serif);font-style:normal;font-weight:300;color:var(--grey);letter-spacing:-.045em}
+p{text-wrap:pretty}
+.btn,.go,.tel,label,.nav a,.problems li,footer a{word-spacing:.08em}
+.skip{position:fixed;left:16px;top:-80px;z-index:99;background:var(--ink);color:var(--white);padding:12px 20px;border-radius:4px}
+.skip:focus{top:16px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 24px;border:0;border-radius:4px;background:var(--green);color:var(--ink);font:700 16px/1 var(--narrow);letter-spacing:-.01em;text-transform:uppercase;white-space:nowrap;cursor:pointer;transition:background .3s,color .3s}
+.btn:hover{background:var(--ink);color:var(--white)}
+.btn svg,.go svg{width:14px;height:14px;transition:transform .4s var(--spring)}
+.btn:hover svg{transform:translateX(4px)}
+.go{display:inline-flex;align-items:center;gap:12px;min-height:44px;font:700 16px/1 var(--narrow);letter-spacing:-.01em;text-transform:uppercase}
+.go i{display:grid;place-items:center;width:32px;height:32px;border-radius:4px;background:var(--green);transition:background .3s,color .3s}
+.go:hover i{background:var(--ink);color:var(--white)}
+.go:hover svg{transform:translateY(3px)}
+
+/* Navigation */
+.nav{position:fixed;z-index:50;top:clamp(16px,2.2vw,32px);left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;padding:8px 8px 8px 22px;background:var(--white);border-radius:8px;box-shadow:0 1px 0 #0a110510,0 12px 40px #0a110512}
+.logo{display:flex;align-items:center;gap:10px;min-height:48px;font:700 23px/1 var(--narrow);letter-spacing:-.04em}
+.logo svg{width:31px;height:22px}
+.nav ul{display:flex;align-items:center;margin-left:20px}
+.nav li a:not(.btn){display:flex;align-items:center;min-height:48px;padding:0 16px;font:700 17px/1 var(--narrow);letter-spacing:-.015em;white-space:nowrap;transition:color .25s}
+.nav li a:not(.btn):hover{color:var(--grey)}
+.nav .btn{min-height:48px;margin-left:8px;padding:0 20px;font-size:15px}
+.menu{display:none}
+
+/* Hero */
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;padding:150px var(--pad) 110px;background:var(--sand);overflow:clip;text-align:center}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero-text{position:relative;z-index:2}
+h1{font-size:clamp(60px,9vw,190px);line-height:.92;letter-spacing:-.045em}
+h1 span{display:block}
+.hero p{max-width:35em;margin:clamp(22px,2.2vw,36px) auto}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 30px}
+.float{position:absolute;z-index:1;width:var(--w);border-radius:clamp(5px,.6vw,9px)}
+
+/* Section shells */
+.sheet{position:relative;z-index:2;background:var(--white);border-radius:var(--round);padding:var(--space) var(--pad);overflow-x:clip}
+.hero+.sheet{margin-top:calc(var(--round)*-1)}
+.problems,.process{border-bottom-left-radius:0;border-bottom-right-radius:0}
+.help,.about{border-top-left-radius:0;border-top-right-radius:0}
+.wrap{max-width:1440px;margin:auto}
+
+/* Problems */
+.problems .wrap{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px}
+.problems h2{grid-column:2/-1}
+.problems ul{grid-column:5/12;margin-top:clamp(48px,6vw,104px)}
+.problems li{padding:clamp(20px,2vw,32px) 0;border-top:1px solid #0a11051f;font:700 clamp(26px,2.5vw,44px)/1.1 var(--narrow);letter-spacing:-.03em;text-wrap:balance}
+.close{grid-column:5/12;padding-top:clamp(24px,2.6vw,44px);border-top:1px solid #0a11051f;font:300 clamp(32px,3.4vw,58px)/1.1 var(--serif);letter-spacing:-.045em}
+
+/* Services */
+.help{padding-top:0}
+.help h2{max-width:11ch;margin:0 auto clamp(56px,7vw,120px);text-align:center}
+.service{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;align-items:center}
+.service+.service{margin-top:clamp(64px,7vw,120px)}
+.service figure{grid-column:2/6}
+.service div{grid-column:7/12}
+.service.flip figure{grid-column:8/12;order:2}
+.service.flip div{grid-column:2/7}
+.service img{width:100%;border-radius:12px;rotate:-2deg}
+.service.flip img{rotate:2deg}
+.service p{max-width:33em;margin-top:clamp(18px,1.8vw,30px);color:var(--soft)}
+
+/* Work */
+.work{position:relative;z-index:1;margin-block:calc(var(--round)*-1);padding:calc(var(--space) + var(--round)) 0;background:var(--ink);color:var(--white)}
+.work header{padding:0 var(--pad);text-align:center}
+.work h2{font-size:clamp(52px,7.4vw,136px)}
+.work header p{max-width:30em;margin:22px auto 0;color:#c9cbbd}
+.track{display:flex;align-items:center;gap:16px;margin-top:48px;padding:0 var(--pad) 12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:var(--pad);scrollbar-width:thin;scrollbar-color:#555c4c transparent}
+.card{position:relative;flex:none;width:min(76vw,320px);scroll-snap-align:start;border-radius:12px;overflow:clip}
+.card img{width:100%}
+.card::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(#0a110500,#0a1105b8)}
+.card h3{position:absolute;z-index:1;left:22px;bottom:22px;font-size:clamp(26px,2vw,34px);letter-spacing:-.025em}
+.tags{position:absolute;z-index:1;top:16px;left:16px;display:flex;gap:6px}
+.tags span{padding:6px 8px;border-radius:3px;background:var(--white);color:var(--ink);font:700 12px/1 var(--narrow);letter-spacing:0;text-transform:uppercase}
+
+/* Process */
+.process h2{max-width:12ch;margin:0 auto clamp(56px,6vw,104px);text-align:center}
+.fan{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.2vw,22px);max-width:1560px;margin:auto}
+.fan li{display:flex;flex-direction:column;min-height:clamp(440px,35vw,600px);padding:clamp(20px,1.8vw,32px);border-radius:10px;background:var(--c);rotate:var(--r)}
+.fan svg{width:min(100%,220px);margin:auto;fill:none;stroke:var(--ink);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.fan svg .w{fill:var(--white)}
+.fan svg .k{fill:var(--ink)}
+.fan h3{font-size:clamp(27px,2.1vw,38px);letter-spacing:-.03em}
+.fan p{min-height:7.6em;margin-top:12px;font-size:clamp(15px,1.05vw,18px);line-height:1.5;font-weight:400}
+
+/* About */
+.about{padding-top:0}
+.about .wrap{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;align-items:center}
+.about img{grid-column:1/6;width:100%;border-radius:12px;rotate:-2.5deg}
+.about div div{grid-column:7/13}
+.about p{max-width:33em;margin-top:clamp(20px,2vw,34px);color:var(--soft)}
+
+/* Review and form */
+.review{display:grid;grid-template-columns:5fr 6fr;gap:clamp(12px,1.4vw,24px);max-width:1568px;margin:auto;padding:clamp(64px,7vw,112px) var(--pad) 0}
+.panel{border-radius:clamp(14px,1.4vw,22px);padding:clamp(26px,3.6vw,64px)}
+.invite{display:flex;flex-direction:column;background:var(--green)}
+.invite em{color:var(--ink)}
+.invite p{max-width:30em;margin:clamp(20px,2vw,32px) 0 40px;font-weight:400}
+.invite .btn{align-self:start;margin-top:auto;background:var(--ink);color:var(--white)}
+.invite .btn:hover{background:var(--white);color:var(--ink)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:26px 20px;background:var(--white)}
+.full{grid-column:1/-1}
+label{display:block;font:700 18px/1.2 var(--narrow);letter-spacing:-.015em}
+input,textarea{display:block;width:100%;min-height:54px;margin-top:10px;padding:14px 16px;border:1px solid #85897b;border-radius:4px;background:var(--ivory);color:var(--ink);font:400 16px/1.5 Stack,system-ui,sans-serif;letter-spacing:-.01em}
+textarea{min-height:140px;resize:vertical}
+::placeholder{color:#686d60;opacity:1}
+input:focus,textarea:focus{outline:3px solid var(--green);outline-offset:0;border-color:var(--ink)}
+.send{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.send small{flex:1 1 200px;font-size:14px;line-height:1.45;color:var(--soft)}
+.status{font-weight:500}
+.status:empty{display:none}
+
+/* Footer */
+footer{display:grid;grid-template-columns:5fr 3fr 3fr;gap:48px clamp(12px,1.4vw,24px);max-width:1568px;margin:auto;padding:clamp(56px,6vw,96px) var(--pad) 36px}
+footer .logo{font-size:34px}
+footer .logo svg{width:44px;height:31px}
+footer li a,.tel{display:inline-flex;align-items:center;min-height:44px;font:700 21px/1 var(--narrow);letter-spacing:-.02em;transition:color .25s}
+footer li a{color:#6c7062}
+footer li a:hover,.tel:hover{color:#2d7d3a}
+.place{display:flex;gap:18px;align-items:flex-start;font-style:normal;font-size:15px;line-height:1.5}
+.plate{flex:none;width:104px;padding:9px 8px 10px;border-radius:7px;background:var(--plate);box-shadow:inset 0 0 0 2px var(--plate),inset 0 0 0 3.5px #fff;color:#fff;text-align:center;font:700 13px/1.2 var(--narrow);letter-spacing:0}
+.plate b{display:block;font-size:46px;line-height:.95;letter-spacing:-.03em}
+.legal{grid-column:1/-1;font-size:14px;color:#6c7062}
+
+/* Motion: CSS only, so scrolling never waits for JavaScript */
+@media (prefers-reduced-motion:no-preference){
+  .float{animation:pop .9s var(--spring) backwards;animation-delay:var(--d)}
+  @keyframes pop{from{opacity:0;scale:.6;translate:0 40px}}
+  @supports (animation-timeline:view()){
+    .problems li{animation:ink linear both;animation-timeline:view();animation-range:cover 12% cover 38%}
+    @keyframes ink{from{color:#b4b4a6}}
+    .service img,.about img{animation:tilt linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+    @keyframes tilt{from{rotate:7deg;translate:0 60px}}
+    @media (min-width:1000px){
+      .fan{view-timeline:--fan}
+      .fan li{animation:fan linear both;animation-timeline:--fan;animation-range:entry 20% cover 48%}
+      @keyframes fan{from{translate:var(--x) 60px;rotate:var(--r0)}}
+    }
+    @media (min-width:900px) and (min-height:600px){
+      .hero{position:sticky;top:0}
+      .work{height:420vh;padding:0;view-timeline:--work}
+      .pin{position:sticky;top:0;height:100vh;display:flex;align-items:center;overflow:clip}
+      .work header{width:100%}
+      .track{position:absolute;left:0;top:50%;width:max-content;margin:0;padding:0 8vw 0 0;gap:5vw;overflow:visible;animation:slide linear both;animation-timeline:--work;animation-range:contain 0% contain 100%}
+      .card{width:min(27vw,54vh)}
+      .card:nth-child(odd){translate:0 -4vh}
+      .card:nth-child(even){translate:0 5vh}
+      @keyframes slide{from{transform:translate(88vw,-50%)}to{transform:translate(calc(100vw - 100%),-50%)}}
+    }
+  }
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+@media (max-width:999px){
+  .fan{grid-template-columns:1fr 1fr}
+  .fan li{min-height:420px}
+  .review{grid-template-columns:1fr}
+  footer{grid-template-columns:1fr 1fr}
+  .brand{grid-column:1/-1}
+}
+@media (max-width:767px){
+  .nav{width:calc(100% - 32px);max-width:420px;flex-wrap:wrap;justify-content:space-between;padding-left:18px}
+  .menu{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 18px;border:0;border-radius:4px;background:var(--sand);color:var(--ink);font:700 15px/1 var(--narrow);text-transform:uppercase;cursor:pointer}
+  .menu svg{width:12px;height:12px;transition:rotate .5s var(--spring)}
+  .menu[aria-expanded=true] svg{rotate:45deg}
+  .nav ul{display:none;width:100%;margin:0;padding:10px 10px 10px 0}
+  .nav.open ul{display:block}
+  .nav li a:not(.btn){min-height:58px;padding:0;font-size:32px;letter-spacing:-.03em}
+  .nav .btn{width:100%;min-height:56px;margin:14px 0 0}
+  .hero{padding:212px 20px 190px}
+  h1{font-size:clamp(50px,17.4vw,92px)}
+  .float{width:var(--mw,20vw);inset:var(--m)!important}
+  .float.wide{display:none}
+  .problems h2,.problems ul,.close{grid-column:1/-1}
+  .service,.about .wrap{display:block}
+  .service div,.about div div{margin-top:40px}
+  .service img{max-width:420px}
+}
+@media (max-width:599px){
+  .fan{grid-template-columns:1fr}
+  .fan li{position:sticky;top:calc(92px + var(--i)*10px);min-height:430px}
+  form,footer{grid-template-columns:1fr}
+  .send .btn{width:100%}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 45 32"><path d="M4.5 32V16a9 9 0 0 1 18 0v16M22.5 16a9 9 0 0 1 18 0v16" fill="none" stroke="currentColor" stroke-width="9"/></symbol>
+  <symbol id="arrow" viewBox="0 0 14 14"><path d="M1 7h11M7.5 2.5 12 7l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="down" viewBox="0 0 14 14"><path d="M7 1v11M2.5 7.5 7 12l4.5-4.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+</svg>
+
+<nav class="nav" aria-label="Main">
+  <a class="logo" href="#top" aria-label="Monoforum Digitals, back to top"><svg aria-hidden="true"><use href="#mark"/></svg>monoforum</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M0 0h4v4H0zM8 0h4v4H8zM0 8h4v4H0zM8 8h4v4H8z"/></svg></button>
+  <ul id="links">
+    <li><a href="#help">How We Help</a></li>
+    <li><a href="#work">Our Work</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a class="btn" href="#review">Get a Free Store Review</a></li>
+  </ul>
+</nav>
+
+<main id="main">
+  <div id="top"><!-- keeps the pinned hero inside the opening sections -->
+  <section class="hero">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M110 960V470a305 305 0 0 1 610 0v490M720 470a305 305 0 0 1 610 0v490" fill="none" stroke="#f8f8f1" stroke-width="190"/></svg>
+    <img class="float" style="--w:8.5vw;left:2.5%;top:13%;--d:.1s;--m:100px auto auto 6%" src="assets/art/candle.svg" width="600" height="750" alt="">
+    <img class="float wide" style="--w:7vw;left:19%;top:5%;--d:.25s" src="assets/art/bottle.svg" width="600" height="750" alt="">
+    <img class="float" style="--w:9vw;right:13%;top:9%;--d:.18s;--m:112px 8% auto auto;--mw:22vw" src="assets/art/page.svg" width="600" height="750" alt="">
+    <img class="float" style="--w:10.5vw;left:7%;bottom:9%;--d:.3s;--m:auto auto 52px 10%;--mw:24vw" src="assets/art/reel.svg" width="600" height="750" alt="">
+    <img class="float wide" style="--w:8vw;right:-2%;top:47%;--d:.4s" src="assets/art/parcel.svg" width="600" height="750" alt="">
+    <img class="float" style="--w:9.5vw;right:11%;bottom:8%;--d:.35s;--m:auto 7% 66px auto" src="assets/art/mug.svg" width="600" height="750" alt="">
+    <div class="hero-text">
+      <h1><span>Good products </span><span>deserve more sales.</span></h1>
+      <p>We help Shopify brands get more orders from the money they already spend on ads. We look at what shoppers see, from the first video to the checkout page, and fix what gets in the way.</p>
+      <div class="cta">
+        <a class="btn" href="#review">Get a Free Store Review <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="go" href="#work"><i><svg aria-hidden="true"><use href="#down"/></svg></i>See Our Work</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheet problems">
+    <div class="wrap">
+      <h2>Sound <em>familiar?</em></h2>
+      <ul>
+        <li>You’re spending more on ads, but orders have stayed flat.</li>
+        <li>People watch your videos and scroll past your products.</li>
+        <li>Shoppers add items to their carts and leave before paying.</li>
+        <li>Sales pick up when you offer a discount and slow down as soon as it ends.</li>
+      </ul>
+      <p class="close">Let’s figure out why.</p>
+    </div>
+  </section>
+
+  <section class="sheet help" id="help">
+    <div class="wrap">
+      <h2>Let’s get more <em>people buying.</em></h2>
+      <article class="service">
+        <figure><img src="assets/art/reel.svg" width="600" height="750" loading="lazy" alt="Illustration of a product reel playing on a phone"></figure>
+        <div>
+          <h3>Give shoppers a reason to stop scrolling.</h3>
+          <p>What does it look like up close? How does it work? Is it worth the price? We make short videos and reels that show your product in use and answer the questions shoppers ask before they buy.</p>
+        </div>
+      </article>
+      <article class="service flip">
+        <figure><img src="assets/art/compare.svg" width="600" height="750" loading="lazy" alt="Illustration of three ads, with one bringing in the most orders"></figure>
+        <div>
+          <h3>Find out which ads bring in orders.</h3>
+          <p>We compare what you spend on each ad with the orders it brings in. Then we put more of your budget behind the ads that bring in customers at a cost your business can afford.</p>
+        </div>
+      </article>
+      <article class="service">
+        <figure><img src="assets/art/size.svg" width="600" height="750" loading="lazy" alt="Illustration of a phone product page with a size guide and delivery date"></figure>
+        <div>
+          <h3>Make it easier to buy.</h3>
+          <p>A shopper shouldn’t have to hunt for a size guide or guess when an order will arrive. We build and improve Shopify stores so customers can choose the right product and check out easily on their phones.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  </div>
+
+  <section class="work" id="work">
+    <div class="pin">
+      <header>
+        <h2>Take a look at our work.</h2>
+        <p>See how we bring products to life on screen, from the first ad to the product page.</p>
+      </header>
+      <!-- Concept artwork. Swap each image for a real project (4:5 ratio), then change its title and tags. -->
+      <div class="track" tabindex="0" role="group" aria-label="Work samples">
+        <article class="card"><img src="assets/art/candle.svg" width="600" height="750" loading="lazy" alt="Lit candle in an orange glass jar"><p class="tags"><span>Concept</span><span>Ads</span></p><h3>The first ad</h3></article>
+        <article class="card"><img src="assets/art/reel.svg" width="600" height="750" loading="lazy" alt="Product reel on a phone"><p class="tags"><span>Concept</span><span>Video</span></p><h3>The reel</h3></article>
+        <article class="card"><img src="assets/art/bottle.svg" width="600" height="750" loading="lazy" alt="Green pump bottle on a plinth"><p class="tags"><span>Concept</span><span>Content</span></p><h3>The close-up</h3></article>
+        <article class="card"><img src="assets/art/page.svg" width="600" height="750" loading="lazy" alt="Mug product page on a phone"><p class="tags"><span>Concept</span><span>Shopify</span></p><h3>The product page</h3></article>
+        <article class="card"><img src="assets/art/parcel.svg" width="600" height="750" loading="lazy" alt="Sealed parcel with a green tick"><p class="tags"><span>Concept</span><span>Checkout</span></p><h3>The order</h3></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheet process">
+    <h2>Here’s how we’ll <em>work together.</em></h2>
+    <ol class="fan">
+      <li style="--c:var(--green);--r:-2deg;--x:120%;--r0:-9deg;--i:0">
+        <svg viewBox="0 0 200 180" aria-hidden="true"><path class="w" d="M36 62h72l8 92H28Z"/><path d="M54 76V50a18 18 0 0 1 36 0v26"/><circle class="w" cx="122" cy="92" r="36"/><path d="M148 118l34 36" stroke-width="9"/><path d="M122 76v20M122 108v.5M158 34l4-14M172 46l14-6"/></svg>
+        <h3>Find the problem</h3><p>We start with your sales goals and follow the steps shoppers take from clicking an ad to placing an order. Where do they leave?</p></li>
+      <li style="--c:var(--pink);--r:1.5deg;--x:40%;--r0:-3deg;--i:1">
+        <svg viewBox="0 0 200 180" aria-hidden="true"><path class="w" d="M62 118h106v34H62zM46 80h106v34H46z"/><path class="w" d="M70 36l104-10 3 34-104 10Z"/><path d="M84 97h44M100 135h44M92 52l50-5"/><path d="M28 70C10 44 24 22 52 26M42 16l12 10-12 12"/><circle class="k" cx="64" cy="97" r="4"/><circle class="k" cx="80" cy="135" r="4"/></svg>
+        <h3>Decide what to fix first</h3><p>We show you what we’d change first and why. That might mean showing the product in use or making shipping costs clear earlier.</p></li>
+      <li style="--c:var(--orange);--r:-1deg;--x:-40%;--r0:4deg;--i:2">
+        <svg viewBox="0 0 200 180" aria-hidden="true"><path d="M24 154h156"/><path class="w" d="M40 112h26v42H40zM86 88h26v66H86zM132 52h26v102h-26z"/><path d="M34 84c30-4 60-18 84-48M104 34l16-2 1 16"/><path d="M172 30l4-12M180 44l12-3"/></svg>
+        <h3>See what works</h3><p>We check whether more visitors buy and how much you spend to get each order.</p></li>
+      <li style="--c:var(--sky);--r:2deg;--x:-120%;--r0:9deg;--i:3">
+        <svg viewBox="0 0 200 180" aria-hidden="true"><path class="w" d="M24 52l50-18 52 18 50-18v102l-50 18-52-18-50 18Z"/><path d="M74 34v102M126 52v102"/><path d="M42 122c16-30 28-4 44-26s24-18 34-12" stroke-dasharray="2 9" stroke-width="5"/><path d="M142 70l18 18M160 70l-18 18" stroke-width="6"/></svg>
+        <h3>Plan the next move</h3><p>We walk you through the results so you know what to keep, what to change and where to spend next.</p></li>
+    </ol>
+  </section>
+
+  <section class="sheet about" id="about">
+    <div class="wrap">
+      <img src="assets/art/team.svg" width="600" height="750" loading="lazy" alt="Four arches holding a pencil, code, a camera and a megaphone">
+      <div>
+        <h2>Meet the people <em>behind your store.</em></h2>
+        <p>We’re Monoforum Digitals, a team of designers, developers, video creators and advertising specialists. We work together so the product shoppers see in your ad is easy to find, understand and buy when they reach your store.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <div class="panel invite">
+      <h2>Where are you <em>losing sales?</em></h2>
+      <p>Send us your store link and tell us what’s been frustrating you. We’ll look at your store through a shopper’s eyes and show you what we’d change first.</p>
+      <a class="btn" href="#form">Get My Free Store Review <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+    <!-- data-endpoint: leave empty to send through WhatsApp, or paste a form service URL to receive requests by email. -->
+    <form class="panel" id="form" action="https://wa.me/97477986334" method="get" data-endpoint="">
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Work email<input name="email" type="email" autocomplete="email" required></label>
+      <label class="full">Store link<input name="store" inputmode="url" autocomplete="url" placeholder="yourstore.com" required></label>
+      <label class="full">What’s the biggest challenge with your store right now?<textarea name="text" placeholder="For example, people add products to their carts but leave before paying." required></textarea></label>
+      <div class="full send">
+        <button class="btn" type="submit">Request My Free Review</button>
+        <small id="note">Opens WhatsApp with your message ready to send.</small>
+      </div>
+      <p class="full status" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <div class="brand">
+    <a class="logo" href="#top" aria-label="Monoforum Digitals, back to top"><svg aria-hidden="true"><use href="#mark"/></svg>monoforum</a>
+    <a class="tel" href="tel:+97477986334">+974 7798 6334</a>
+  </div>
+  <ul>
+    <li><a href="#help">How We Help</a></li>
+    <li><a href="#work">Our Work</a></li>
+    <li><a href="#about">About Us</a></li>
+  </ul>
+  <address class="place">
+    <span class="plate" aria-hidden="true"><b>38</b>Street 963<br>Zone 26</span>
+    <span>Monoforum Digitals<br>Building 38, Floor 5<br>Street 963, Zone 26<br>Qatar</span>
+  </address>
+  <p class="legal">© 2026 Monoforum Digitals</p>
+</footer>
+
+<script>
+(() => {
+  const nav = document.querySelector('.nav'), menu = nav.querySelector('.menu');
+  const toggle = open => { nav.classList.toggle('open', open); menu.setAttribute('aria-expanded', open); };
+  menu.onclick = () => toggle(!nav.classList.contains('open'));
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => toggle(false)));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { toggle(false); menu.focus(); } });
+
+  const form = document.getElementById('form'), status = form.querySelector('.status'), button = form.querySelector('button');
+  const endpoint = form.dataset.endpoint;
+  if (endpoint) document.getElementById('note').remove();
+  document.querySelector('.invite .btn').addEventListener('click', e => {
+    e.preventDefault();
+    form.scrollIntoView();
+    form.elements.name.focus({ preventScroll: true });
+  });
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const data = new FormData(form);
+    if (!endpoint) {
+      const text = `Hi Monoforum, I'd like a free store review.\n\nName: ${data.get('name')}\nEmail: ${data.get('email')}\nStore: ${data.get('store')}\n\n${data.get('text')}`;
+      window.open('https://wa.me/97477986334?text=' + encodeURIComponent(text), '_blank', 'noopener');
+      status.textContent = 'Your message is ready in WhatsApp. Press send there to reach us.';
+      return;
+    }
+    button.disabled = true;
+    try {
+      const res = await fetch(endpoint, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+      if (!res.ok) throw 0;
+      form.reset();
+      status.textContent = 'Thanks! We’ve received your request and will follow up by email.';
+    } catch {
+      status.textContent = 'That didn’t send. Please try again, or call us on +974 7798 6334.';
+    }
+    button.disabled = false;
+  });
+})();
+</script>
+</body>
+</html>
