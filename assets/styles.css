@@ -13,12 +13,6 @@
   src: url(https://fonts.gstatic.com/s/stacksanstext/v1/kJErBuAJ-Q0hiGPmzHEu345X1JJnCry4.woff2) format("woff2");
 }
 @font-face {
-  font-family: Serif;
-  font-weight: 300;
-  font-display: swap;
-  src: url(https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBt4ByzBDXXD9JVF438wJo_wC-ZF.woff2) format("woff2");
-}
-@font-face {
   font-family: NarrowFallback;
   font-weight: 700;
   src: local("Arial Bold"), local("Arial-BoldMT");
@@ -58,7 +52,6 @@
   --ease: cubic-bezier(.65, 0, .05, 1);
   --spring: cubic-bezier(.68, -.2, .32, 1.2);
   --narrow: Narrow, NarrowFallback, "Arial Narrow", sans-serif;
-  --serif: Serif, Georgia, serif;
 }
 
 *,
@@ -150,11 +143,10 @@ h3 {
 }
 
 em {
-  font-family: var(--serif);
+  font-family: inherit;
   font-style: normal;
-  font-weight: 300;
+  font-weight: inherit;
   color: var(--grey);
-  letter-spacing: -.045em;
 }
 
 p {
@@ -582,8 +574,8 @@ footer a,
 }
 
 .close span {
-  font: 300 clamp(30px, 3.2vw, 54px)/1.1 var(--serif);
-  letter-spacing: -.045em;
+  font: 700 clamp(30px, 3.2vw, 54px)/1.05 var(--narrow);
+  letter-spacing: -.035em;
 }
 
 /* Services */
