@@ -38,9 +38,13 @@
   };
 
   function normalizePath(pathname) {
-    let p = pathname.replace(/\/+$/, '');
-    if (p === '' || p.endsWith('/index.html')) return '/index.html';
-    return p;
+    const p = pathname.replace(/\/index\.html$/i, '').replace(/\/+$/, '');
+    return p || '/';
+  }
+
+  if (location.protocol !== 'file:' && /\/index\.html$/i.test(location.pathname)) {
+    const clean = location.pathname.replace(/index\.html$/i, '') + location.search + location.hash;
+    history.replaceState(history.state, '', clean || '/');
   }
 
   // --- 3-Layer Curved SVG Curtain (Mandelo signature) ---
@@ -203,7 +207,8 @@
         if (location.protocol !== 'file:' || !reducedMotion()) {
           sessionStorage.setItem('mf_reveal', '1');
         }
-        window.location.href = targetUrl;
+        const fallbackUrl = location.protocol === 'file:' && /\/$/.test(targetUrl) ? `${targetUrl}index.html` : targetUrl;
+        window.location.href = fallbackUrl;
       } finally {
         isTransitioning = false;
       }
