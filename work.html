@@ -26,6 +26,7 @@
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="wordmark" viewBox="0 0 472.5 76.5"><g fill="currentColor"><path d="M5.3,1.1h19.3l7.5,45.5l7.4-45.5h20l4.8,74.4h-15l-2.1-53.3l-8.4,53.3H25.4l-8.3-53.7L15,75.5H0L5.3,1.1z"/><path d="M92,0c15.3,0,25.3,12.1,25.3,38.5s-10,38.1-25.3,38.1c-15.7,0-25.5-11.7-25.5-38.1S76.7,0,92,0z M91.9,62.1c5.6,0,10-7,10-23.6c0-16.5-4.4-24-10-24c-5.5,0-10,7.5-10,24C81.9,55.1,86.3,62.1,91.9,62.1z"/><path d="M121.1,1.1h13.2l15.8,41l1.1,2.7l0.1-0.1l-0.7-5.4V1.1h15.1v74.4h-13.2l-15.8-40.3l-1.1-2.7l-0.1,0.1l0.7,5.4v37.4h-15.1V1.1z"/><path d="M195,0c15.3,0,25.3,12.1,25.3,38.5s-10,38.1-25.3,38.1c-15.7,0-25.5-11.7-25.5-38.1S179.7,0,195,0z M194.9,62.1c5.6,0,10-7,10-23.6c0-16.5-4.4-24-10-24c-5.5,0-10,7.5-10,24C184.9,55.1,189.3,62.1,194.9,62.1z"/><path d="M224.1,1.1H256v13.1h-16.7v16.5H256v12h-16.7v32.9h-15.2V1.1z"/><path d="M284.8,0c15.3,0,25.3,12.1,25.3,38.5s-10,38.1-25.3,38.1c-15.7,0-25.5-11.7-25.5-38.1S269.5,0,284.8,0z M284.7,62.1c5.6,0,10-7,10-23.6c0-16.5-4.4-24-10-24c-5.5,0-10,7.5-10,24C274.7,55.1,279.2,62.1,284.7,62.1z"/><path d="M313.9,1.1h19.9c12.5,0,21.9,8.2,21.9,26.5c0,10.4-3.5,17.8-9,21.9l8.1,26h-15.2l-6.3-22h-4.4v22h-15V1.1z M331.7,41.9c5.5,0,9-4,9-13.8s-3.5-13.8-9-13.8h-2.8v27.6H331.7z"/><path d="M359.4,54.8V1.1h14.9v49.1c0,7.3,2.1,11.6,7.4,11.6c5.2,0,7.3-4.3,7.3-11.6V1.1H404v53.7c0,13.8-8.8,21.7-22.2,21.8C368.4,76.7,359.4,68.6,359.4,54.8z"/><path d="M413.4,1.1h19.3l7.5,45.5l7.4-45.5h20l4.8,74.4h-15l-2.1-53.3l-8.4,53.3h-13.5l-8.3-53.7L423,75.5h-15L413.4,1.1z"/></g></symbol>
   <symbol id="arrow" viewBox="0 0 14 14"><path d="M1 7h11M7.5 2.5 12 7l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="arrow-ne" viewBox="0 0 12 12"><path d="M2 10 10 2M4 2h6v6" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
 </svg>
 
 <nav class="nav" aria-label="Primary">
@@ -147,16 +148,6 @@
     </div>
   </section>
 
-  <section class="cta-band">
-    <div class="cta-card">
-      <div>
-        <h2>Want this for <em>your store?</em></h2>
-        <p>Send us your store link and we’ll show you where shoppers are dropping off between your first ad and checkout.</p>
-      </div>
-      <a class="btn" href="review.html">Get My Free Store Review <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    </div>
-  </section>
-
   <dialog id="case-dialog" class="case-dialog" aria-labelledby="case-dialog-title">
     <div class="case-dialog__inner">
       <div class="case-dialog__media">
@@ -178,25 +169,79 @@
   </dialog>
 </main>
 
-<footer>
-  <div class="brand">
-    <a class="logo" href="./" aria-label="Monoforum Digitals, home"><svg aria-hidden="true"><use href="#wordmark"/></svg></a>
-    <p class="tagline">Shopify design, video and advertising.</p>
-    <a class="tel" href="tel:+97477986334">+974 7798 6334</a>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cta">
+      <div class="footer-cta__media">
+        <img src="assets/art/team.svg" width="600" height="750" loading="lazy" alt="Monoforum Digitals creative and engineering team">
+      </div>
+      <div class="footer-cta__card">
+        <h2>Is your store ready <em>for more sales?</em></h2>
+        <div class="footer-cta__links">
+          <a class="u-link" href="review.html">Get a Free Store Review</a>
+          <a class="u-link" href="https://wa.me/97477986334" target="_blank" rel="noopener">WhatsApp Our Team</a>
+          <a class="u-link" href="tel:+97477986334">+974 7798 6334</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-mid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="./" aria-label="Monoforum Digitals, home">
+          <img src="assets/favicon.png" width="44" height="44" alt="">
+          <svg aria-hidden="true"><use href="#wordmark"/></svg>
+        </a>
+        <p class="footer-tagline">Shopify design, video and advertising.</p>
+      </div>
+
+      <div class="footer-right">
+        <nav class="footer-links" aria-label="Footer">
+          <span class="footer-label">Links</span>
+          <div class="footer-links__cols">
+            <ul>
+              <li><a href="./">Home</a></li>
+              <li><a href="how-we-help.html">How We Help</a></li>
+              <li><a href="work.html">Our Work</a></li>
+            </ul>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="review.html">Free Review</a></li>
+            </ul>
+          </div>
+        </nav>
+
+        <div class="footer-actions">
+          <a class="social-pill" href="https://wa.me/97477986334" target="_blank" rel="noopener"><span>WhatsApp</span><span class="social-pill__icon" aria-hidden="true"><svg><use href="#arrow-ne"/></svg></span></a>
+          <a class="social-pill" href="tel:+97477986334"><span>Call Us</span><span class="social-pill__icon" aria-hidden="true"><svg><use href="#arrow-ne"/></svg></span></a>
+          <a class="social-pill" href="work.html"><span>Our Work</span><span class="social-pill__icon" aria-hidden="true"><svg><use href="#arrow-ne"/></svg></span></a>
+          <a class="social-pill" href="review.html"><span>Free Review</span><span class="social-pill__icon" aria-hidden="true"><svg><use href="#arrow-ne"/></svg></span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="office-card">
+        <div class="office-card__media">
+          <span class="office-card__badge">Doha · Qatar</span>
+          <span class="office-card__plate" aria-hidden="true"><b>38</b>Street 963 · Zone 26</span>
+        </div>
+        <address class="office-card__meta">
+          <span>Building 38, Floor 5</span>
+          <span class="office-card__city">Street 963, Zone 26 · Qatar</span>
+        </address>
+      </div>
+
+      <div class="footer-bottom__right">
+        <p class="footer-legal">© 2026 Monoforum Digitals</p>
+        <div class="footer-plates" aria-label="Core capabilities">
+          <span class="footer-plate">Shopify</span>
+          <span class="footer-plate">Reels</span>
+          <span class="footer-plate">Paid Ads</span>
+          <span class="footer-plate">CRO</span>
+        </div>
+      </div>
+    </div>
   </div>
-  <nav aria-label="Footer">
-    <ul>
-      <li><a href="how-we-help.html">How We Help</a></li>
-      <li><a href="work.html">Our Work</a></li>
-      <li><a href="about.html">About Us</a></li>
-      <li><a href="review.html">Free Store Review</a></li>
-    </ul>
-  </nav>
-  <address class="place">
-    <span class="plate" aria-hidden="true"><b>38</b>Street 963<br>Zone 26</span>
-    <span>Monoforum Digitals<br>Building 38, Floor 5<br>Street 963, Zone 26<br>Qatar</span>
-  </address>
-  <p class="legal">© 2026 Monoforum Digitals</p>
 </footer>
 
 <script src="assets/app.js"></script>
